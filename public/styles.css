@@ -1,0 +1,54 @@
+:root{
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --accent:#3B82F6;
+  --text:#111827;
+  --error:#ef4444;
+  --ok:#10b981;
+  font-family:system-ui, sans-serif;
+}
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--bg);
+}
+.card{
+  background:var(--card);
+  padding:2rem 2.5rem;
+  border-radius:8px;
+  box-shadow:0 4px 12px rgba(0,0,0,.08);
+  width:100%;
+  max-width:380px;
+}
+h1{margin-top:0;font-size:1.5rem}
+label{
+  display:block;
+  margin-bottom:1rem;
+  font-size:.9rem;
+  color:var(--text);
+}
+input{
+  width:100%;
+  padding:.55rem .65rem;
+  margin-top:.25rem;
+  border:1px solid #d1d5db;
+  border-radius:4px;
+  font-size:1rem;
+}
+button{
+  width:100%;
+  padding:.6rem;
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  border-radius:4px;
+  font-size:1rem;
+  cursor:pointer;
+}
+button:hover{background:#2563eb}
+#msg{margin-top:.75rem;font-size:.85rem;text-align:center}
+.error{color:var(--error)}
+.success{color:var(--ok)}
